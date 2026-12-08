@@ -1,0 +1,1 @@
+"""Backend FastAPI para leitura e correção de cartões-resposta OBMEP (YOLO26n + OMR)."""
